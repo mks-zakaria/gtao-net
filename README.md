@@ -21,6 +21,7 @@ classroom) and two webcam benchmarks, [DAiSEE](https://arxiv.org/abs/1609.01885)
 
 **Links**
 - Results and verification: https://github.com/mks-zakaria/gtao-net
+- Companion study (LACE-Net, a cue-based baseline of 44 to 707 parameters compared with gTAO-Net): https://github.com/mks-zakaria/lace-net
 - Kaggle kernels (training code, v2 reference runs):
   [DIPSER](https://www.kaggle.com/code/zakariamakhas/gtao-net-dipser-grid-v2-nested-early-stopping) ·
   [DAiSEE](https://www.kaggle.com/code/zakariamakhas/gtao-net-daisee-v2-nested-early-stopping) ·
