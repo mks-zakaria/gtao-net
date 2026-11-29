@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this software or its results, please cite it as below."
-title: "gTAO-Net: The Evaluation Protocol Outweighs Fusion in Classroom Attention Estimation. Results and verification"
+message: "If you use these results, please cite them as below."
+type: dataset
+title: "gTAO-Net: The Evaluation Protocol Outweighs Fusion in Classroom Attention Estimation. Results"
 authors:
   - family-names: Makhkhas
     given-names: Zakaria
@@ -10,7 +11,6 @@ authors:
     given-names: Abdelalim
 version: 3.0
 date-released: "2026-11-27"
-license: MIT
 keywords:
   - student attention estimation
   - multimodal ordinal fusion
